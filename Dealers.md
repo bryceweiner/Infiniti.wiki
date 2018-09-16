@@ -9,4 +9,4 @@ A new address is created in the user’s wallet which is then used to create and
   - Email address
   - IPFS Content ID for an image
 
-Once the creation [message](https://github.com/bryceweiner/Infiniti/wiki/Operation#messages) is confirmed on the blockchain, a Dealer is considered “active” and may create a valid [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) of [Cards](https://github.com/bryceweiner/Infiniti/wiki/Cards). 
+Once the creation [message](https://github.com/bryceweiner/Infiniti/wiki/Operation#messages) is confirmed on the blockchain, a [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) is considered “active” and may create a valid [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) of [Cards](https://github.com/bryceweiner/Infiniti/wiki/Cards). 
