@@ -9,4 +9,4 @@ A Deck describes the features and facets of the Cards contained in the Deck. A D
   - MONO – All card transactions are amounts defaulted to 1
   - SINGLETON – A special MONO deck where the initial [Card](https://github.com/bryceweiner/Infiniti/wiki/Cards) transfers are serialized with RFC4122 UUIDs
 - Asset specific metadata
-- The XTO transaction fee to be paid to have a [Card](https://github.com/bryceweiner/Infiniti/wiki/Cards) transfer transaction considered as valid (may not be less than 0.001XTO)
+- The XTO transaction fee to be paid to have a [Card](https://github.com/bryceweiner/Infiniti/wiki/Cards) transfer [message](https://github.com/bryceweiner/Infiniti/wiki/Operation#messages) considered as valid (may not be less than 0.001XTO)
