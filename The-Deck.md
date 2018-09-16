@@ -1,4 +1,3 @@
-The Deck
 A Deck describes the features and facets of the Cards contained in the Deck. A Deck is described by:
 - A RFC4122 UUID
 - The number of decimal places into which a Card may be divided
