@@ -14,8 +14,8 @@ Put simply, Infiniti takes advantage of those aspects of Bitcoin-based cryptocur
 ## How Does It Do This?
 To accomplish this, Infiniti provides:
 - A means to directly interface with a cryptocurrent peer-to-peer network without the core client
-- A means to create and manage hierarchical deterministic wallets which are used to manage identity
-- A means to create and manage token assets Tao (XTO) blockchain
-- A means to query cryptocurrency blockchains running Infiniti clients other than Tao
-- Implementation of a new concept of a "metaproof": a cryptographic proof based on blockchain usage
+- [A means to create and manage hierarchical deterministic wallets which are used to manage identity](https://github.com/bryceweiner/Infiniti/wiki/Identity)
+- [A means to create and manage token assets Tao (XTO) blockchain](https://github.com/bryceweiner/Infiniti/wiki/The-Deck)
+- [A means to query cryptocurrency blockchains running Infiniti clients other than Tao](https://github.com/bryceweiner/Infiniti/wiki/Multicoin-Support)
+- [Implementation of a new concept of a "metaproof": a cryptographic proof based on blockchain usage](https://github.com/bryceweiner/Infiniti/wiki/Metaproofs)
 - Implementation of a method of conducting blockchain-based voting
