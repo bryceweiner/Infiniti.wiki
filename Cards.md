@@ -1,6 +1,6 @@
 # Card Transaction Types
 ## Issuance
-An Issuance Transaction is a CardTransfer transaction which originates from a Dealer for a Deck which was spawned by that Dealer.  A Dealer of a Deck may not be the recipient of a CardTransfer transaction for a Deck which they spawned.
+An Issuance Transaction is a CardTransfer transaction which originates from a [Dealer](https://github.com/bryceweiner/Infiniti/wiki/The-Dealer) for a [Deck](https://github.com/bryceweiner/Infiniti/wiki/The-Deck) which was spawned by that [Dealer](https://github.com/bryceweiner/Infiniti/wiki/The-Dealer).  A [Dealer](https://github.com/bryceweiner/Infiniti/wiki/The-Dealer) of a [Deck](https://github.com/bryceweiner/Infiniti/wiki/The-Deck) may not be the recipient of a CardTransfer transaction for a [Deck](https://github.com/bryceweiner/Infiniti/wiki/The-Deck) which they spawned.
 ## Transfer
 Cards are sent between users via CardTransfer transactions. 
 ## Burn
