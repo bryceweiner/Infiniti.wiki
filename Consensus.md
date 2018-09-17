@@ -6,7 +6,7 @@ Independent data consensus is a unique function of a cryptocurrency and that whi
 - Active - The data object is fully confirmed in the blockchain.
 
 # Global State Consensus
-Consensus operations are only performed on Active protocol objects.  Consensus validity of an object itself has several layers:
+Global state consensus operations are only performed on Active protocol objects.  Consensus validity of an object itself has several layers:
 - Blockchain consensus - Determine if the object is Active
 - Protocol consensus - The existence of the object conforms to all protocol rules for that object
 - Application consensus - The existence of the object meets requirements for a specific protocol application
