@@ -12,14 +12,14 @@ Global state consensus operations are only performed on Active protocol objects.
 - Application consensus - The existence of the object meets requirements for a specific protocol application
 
 **Any object which fails any layer of consensus may be ignored in the global state.**
-# Object Rules
+# Protocol Consensus
 ## Identity
 ## Deck
 ## Card
 ## Metaproof
 ## Claim
 ## Vote
-# Protocol Applications
+# Application Consensus
 ## Register Dealer
 ## Spawn Deck
 ## Issue Cards
