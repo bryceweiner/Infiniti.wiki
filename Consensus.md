@@ -1,0 +1,32 @@
+# Local State Consensus
+Independent data consensus is a unique function of a cryptocurrency and that which produces the global state.  A second layer protocol, or "metaprotocol", such as Infiniti adds an additional layer of consensus, that of the data objects created by the protocol.  The validity of these data objects is derived from the operation of the underlying blockchain layer.  Due to the fact that is a function of block creation, as the global state only changes with the introduction of new data as a new block in the chain, protocol data objects consumed by applications may then provide access to the global state for any given moment in time if they are valid.  For data objects this creates a local state:
+- Unregistered - The data object has been created locally but not submitted to the network
+- Mempool - The data object has been submitted to the network but has not entered a block
+- Pending - The data object has entered a block but is not yet confirmed
+- Active - The data object is fully confirmed in the blockchain.
+# Global State Consensus
+As the local state of an object is available only after it becomes Active, consensus operations are only performed on Active protocol objects.  Consensus validity of an object itself has several layers:
+- Blockchain consensus - Determine if the object is Active
+- Protocol consensus - The existence of the object conforms to all protocol rules for that object
+- Application consensus - The existence of the object meets requirements for a specific protocol application
+
+**Any object which fails any layer of consensus may be ignored in the global state.**
+## Object Rules
+### Identity
+### Deck
+### Card
+### Metaproof
+### Claim
+### Vote
+## Object Applications
+### Register Dealer
+### Spawn Deck
+### Issue Cards
+### Transfer Cards
+### Burn Cards
+### Issue Metaproof
+### Claim Metaproof
+#### On Chain
+#### Off Chain
+### Create Vote
+### Cast Vote
