@@ -4,6 +4,7 @@ Independent data consensus is a unique function of a cryptocurrency and that whi
 - Mempool - The data object has been submitted to the network but has not entered a block
 - Pending - The data object has entered a block but is not yet confirmed
 - Active - The data object is fully confirmed in the blockchain.
+
 # Global State Consensus
 As the local state of an object is available only after it becomes Active, consensus operations are only performed on Active protocol objects.  Consensus validity of an object itself has several layers:
 - Blockchain consensus - Determine if the object is Active
@@ -11,22 +12,22 @@ As the local state of an object is available only after it becomes Active, conse
 - Application consensus - The existence of the object meets requirements for a specific protocol application
 
 **Any object which fails any layer of consensus may be ignored in the global state.**
-## Object Rules
-### Identity
-### Deck
-### Card
-### Metaproof
-### Claim
-### Vote
-## Object Applications
-### Register Dealer
-### Spawn Deck
-### Issue Cards
-### Transfer Cards
-### Burn Cards
-### Issue Metaproof
-### Claim Metaproof
-#### On Chain
-#### Off Chain
-### Create Vote
-### Cast Vote
+# Object Rules
+## Identity
+## Deck
+## Card
+## Metaproof
+## Claim
+## Vote
+# Object Applications
+## Register Dealer
+## Spawn Deck
+## Issue Cards
+## Transfer Cards
+## Burn Cards
+## Issue Metaproof
+## Claim Metaproof
+### On Chain
+### Off Chain
+## Create Vote
+## Cast Vote
