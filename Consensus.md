@@ -19,7 +19,7 @@ As the local state of an object is available only after it becomes Active, conse
 ## Metaproof
 ## Claim
 ## Vote
-# Object Applications
+# Protocol Applications
 ## Register Dealer
 ## Spawn Deck
 ## Issue Cards
