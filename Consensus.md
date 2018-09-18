@@ -13,6 +13,10 @@ Global state consensus consists of only Active protocol objects.  Consensus vali
 
 **Any object which fails any layer of consensus may be ignored in the global state.**
 # Protocol Consensus
+Protocol consensus for the Infiniti protocol begins with the structure of the message transaction. All message transactions must contain:
+- An Infiniti OP_RETURN key
+- Pay a 0.001XTO fee
+- A valid Infiniti protocol message in the transaction data (comment) field.
 ## Identity
 ## Deck
 ## Card
