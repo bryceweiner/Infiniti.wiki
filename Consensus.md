@@ -17,6 +17,7 @@ Protocol consensus for the Infiniti protocol begins with the structure of the me
 - An Infiniti OP_RETURN key
 - Pay a 0.001XTO fee
 - A valid Infiniti protocol message in the transaction data (comment) field.
+A valid Infiniti object is also unique.  No UUID may be duplicated or reused across any object.
 ## Identity
 ## Deck
 ## Card
