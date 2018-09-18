@@ -20,7 +20,9 @@ Protocol consensus for the Infiniti protocol begins with the structure of the [m
   - A valid Infiniti object is also unique.  No UUID may be duplicated or reused across any object.
 ## Protocol Consensus
 ### Identity
+The Identity object requires the simplest consensus beyond the blockchain layer.  It's sole additional requirement is that the public key being registered is unique.
 ### Deck
+Deck object consensus requires that the [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) be a valid Identity object.  In addition, a valid [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) is one which matches the UTXO being consumed to fund the [message](https://github.com/bryceweiner/Infiniti/wiki/Operation#messages) transaction containing the creating the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) object proving the indicated [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) is the issuer of the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks).
 ### Card
 ### Metaproof
 ### Claim
