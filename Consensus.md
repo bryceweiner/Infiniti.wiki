@@ -24,6 +24,15 @@ The [Identity](https://github.com/bryceweiner/Infiniti/wiki/Identity) object req
 ### Deck
 [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) object consensus requires that the [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) be a valid [Identity](https://github.com/bryceweiner/Infiniti/wiki/Identity) object.  In addition, a valid [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) is one which matches the UTXO being consumed to fund the [message](https://github.com/bryceweiner/Infiniti/wiki/Operation#messages) transaction containing the creating the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) object proving the indicated [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) is the issuer of the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks).
 ### Card
+CardTransfer transactions have a different meaning depending upon:
+- If the Card transfer message originated from the Dealer of the Deck from which cards are transferred, or
+- If the destination of the Card transfer is to be the Dealer of the Deck.
+#### Transfer
+A CardTransfer transaction is one in which a user reassigns an amount of assets to another address.  A user may not reassign an amount of an asset greater than that amount which is in their possession, or sent to that address in previous CardTransfer transactions.  The public key which signs the blockchain transaction must match the address to which the assets were initially sent. 
+#### Issuance 
+An Issuance transaction is a CardTransfer transaction which originates from the Dealer of the Deck from which Cards are to be transferred.  **All CardTransfer transactions originating from a Dealer are considered Issuance transactions, and are validated in accordance with the Issuance Mode of the Deck.**  As such, Dealers may not be recipients of CardTransfer transactions, as such assets will unable to be transferred again, and the assets are considered destroyed or "burnt".
+#### Burn
+A Burn transaction is a CardTransfer transaction in which Cards are returned to the Dealer of the Deck, rendering those assets unspendable.
 ### Metaproof
 ### Claim
 ### Vote
