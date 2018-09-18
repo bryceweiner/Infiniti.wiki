@@ -30,7 +30,7 @@ CardTransfer transactions have a different meaning depending upon:
 #### Transfer
 A CardTransfer transaction is one in which a user reassigns an amount of assets to another address.  A user may not reassign an amount of an asset greater than that amount which is in their possession, or sent to that address in previous CardTransfer transactions.  The public key which signs the blockchain transaction must match the address to which the assets were initially sent. 
 
-CardTransfers may be performed in batches, where two arrays are provided: one of amounts and one of destination addresses.  The two arrays must be of equal length and the sum of the amounts must not exceed the balance of assets held by the address issuing the CardTransfer message.
+CardTransfers may be performed in batches, where two arrays are provided: one of amounts and one of destination addresses.  The two arrays must be of equal length and the sum of the amounts must not exceed the balance of assets held by the address issuing the CardTransfer message.  As each address then corresponds to an amount, the amount to be transferred to each address is the amount within the amount array with the same index as the address in the address array. 
 #### Issuance 
 An Issuance transaction is a CardTransfer transaction which originates from the Dealer of the Deck from which Cards are to be transferred.  **All CardTransfer transactions originating from a Dealer are considered Issuance transactions, and are validated in accordance with the Issuance Mode of the Deck.**  As such, Dealers may not be recipients of CardTransfer transactions, as such assets will unable to be transferred again, and the assets are considered destroyed or "burnt".
 #### Burn
