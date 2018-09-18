@@ -24,7 +24,7 @@ A valid Infiniti object is also unique.  No UUID may be duplicated or reused acr
 ### Card
 ### Metaproof
 ### Claim
-## Vote
+### Vote
 ## Application Consensus
 ### Register Dealer
 ### Spawn Deck
