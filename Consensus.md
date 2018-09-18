@@ -12,27 +12,27 @@ Global state consensus consists of only Active protocol objects.  Consensus vali
 - Application consensus - The existence of the object meets requirements for a specific protocol application
 
 **Any object which fails any layer of consensus may be ignored in the global state.**
-# Protocol Consensus
+## Protocol Consensus
 Protocol consensus for the Infiniti protocol begins with the structure of the [message](https://github.com/bryceweiner/Infiniti/wiki/Operation#messages) transaction. All [message](https://github.com/bryceweiner/Infiniti/wiki/Operation#messages) transactions must contain:
 - An Infiniti [OP_RETURN key](https://github.com/bryceweiner/Infiniti/wiki/Operation#op_return-key)
 - Pay a 0.001XTO fee
 - A valid Infiniti protocol [message](https://github.com/bryceweiner/Infiniti/wiki/Operation#messages) in the transaction data (comment) field.
 A valid Infiniti object is also unique.  No UUID may be duplicated or reused across any object.
-## Identity
-## Deck
-## Card
-## Metaproof
-## Claim
+### Identity
+### Deck
+### Card
+### Metaproof
+### Claim
 ## Vote
-# Application Consensus
-## Register Dealer
-## Spawn Deck
-## Issue Cards
-## Transfer Cards
-## Burn Cards
-## Issue Metaproof
-## Claim Metaproof
-### On Chain
-### Off Chain
-## Create Vote
-## Cast Vote
+## Application Consensus
+### Register Dealer
+### Spawn Deck
+### Issue Cards
+### Transfer Cards
+### Burn Cards
+### Issue Metaproof
+### Claim Metaproof
+#### On Chain
+#### Off Chain
+### Create Vote
+### Cast Vote
