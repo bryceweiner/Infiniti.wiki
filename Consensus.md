@@ -27,6 +27,8 @@ The [Identity](https://github.com/bryceweiner/Infiniti/wiki/Identity) object req
 CardTransfer transactions have a different meaning depending upon:
 - If the Card transfer message originated from the Dealer of the Deck from which cards are transferred, or
 - If the destination of the Card transfer is to be the Dealer of the Deck.
+
+**Note: unlike Deck spawn transactions which require the fee be paid from the Dealer address, the fees for CardTransfer transactions may be paid from any address in an Infiniti wallet.**
 #### Transfer
 A CardTransfer transaction is one in which a user reassigns an amount of assets to another address.  A user may not reassign an amount of an asset greater than that amount which has been sent to their address, subtracting those assets sent from that address in previous CardTransfer transactions.  The public key which signs the blockchain transaction must match the address to which the assets were initially sent. 
 
