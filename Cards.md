@@ -1,4 +1,6 @@
 # Card Transaction Types
+Message declaration: (https://github.com/bryceweiner/Infiniti/blob/master/infiniti/protocol/protobuf/ip_card.proto)
+
 ## Issuance
 An Issuance Transaction is a CardTransfer [message](https://github.com/bryceweiner/Infiniti/wiki/Operation#messages) which originates from a [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) for a [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) which was spawned by that [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers).  A [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) of a [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) may not be the recipient of a CardTransfer [message](https://github.com/bryceweiner/Infiniti/wiki/Operation#messages) for a [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) which they spawned.
 ## Transfer
