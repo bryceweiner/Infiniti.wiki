@@ -34,7 +34,7 @@ A CardTransfer transaction is one in which a user reassigns an amount of assets 
 
 **CardTransfers may be performed in batches**, where two arrays are provided: one of amounts and one of destination addresses.  The two arrays must be of equal length and the sum of the amounts must not exceed the balance of assets held by the address issuing the CardTransfer message.  As each address then corresponds to an amount, the amount to be transferred to each address is the amount within the amount array with the same index as the address in the address array. 
 
-**Note: As the limit to the data which is attached to an XTO transaction is 1024 bytes, there is a maximum number of addresses to which assets may be reassigned per batch.  Large distributions may require several batch CardTransfer transactions.**
+**Note: As the limit to the data which is attached to an XTO transaction is 1024 bytes, there is a maximum number of addresses to which assets may be reassigned per batch.  Large distributions may require several CardTransfer batch transactions.**
 #### Issuance 
 An Issuance transaction is a CardTransfer transaction which originates from the Dealer of the Deck from which Cards are to be transferred.  **All CardTransfer transactions originating from a Dealer are considered Issuance transactions, and are validated in accordance with the Issuance Mode of the Deck.**  As such, Dealers may not be recipients of CardTransfer transactions, as such assets will unable to be transferred again, and the assets are considered destroyed or "burnt".
 #### Burn
