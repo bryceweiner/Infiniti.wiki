@@ -38,8 +38,6 @@ A valid [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) [mess
 ### Claim
 ### Vote
 ## Application Consensus
-### Register Dealer
-### Spawn Deck
 ### Issue Cards
 An Issuance transaction is a [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transaction which originates from the [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) of the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) from which [Cards](https://github.com/bryceweiner/Infiniti/wiki/Cards) are to be transferred.  **All [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transactions originating from a [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) are considered Issuance transactions, and are validated in accordance with the Issuance Mode of the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks).**  As such, [Dealers](https://github.com/bryceweiner/Infiniti/wiki/Dealers) may not be recipients of [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transactions, as such assets will unable to be transferred again, and as such the assets sent to the address of a [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) which issued the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) are considered destroyed or "burnt" (see below).
 
