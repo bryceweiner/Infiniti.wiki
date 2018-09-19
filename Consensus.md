@@ -30,7 +30,7 @@ CardTransfer transactions have a different meaning depending upon:
 
 **Note: unlike Deck spawn transactions which require the fee be paid from the Dealer address, the fees for CardTransfer transactions may be paid from any address in an Infiniti wallet.**
 #### Transfer
-A CardTransfer transaction is one in which a user reassigns an amount of assets to another address.  A user may not reassign an amount of an asset greater than that amount which has been sent to their address, subtracting those assets sent from that address in previous CardTransfer transactions, which creates a balance.  The public key which signs the blockchain transaction must match the address to which the assets were initially sent. 
+A CardTransfer transaction is one in which a user reassigns an amount of assets to another address.  A user may not reassign an amount of an asset greater than that amount which has been sent to their address, subtracting those assets sent from that address in previous CardTransfer transactions (which creates a balance).  The public key which signs the blockchain transaction must match the address to which the assets were initially sent. 
 
 CardTransfers may be performed in batches, where two arrays are provided: one of amounts and one of destination addresses.  The two arrays must be of equal length and the sum of the amounts must not exceed the balance of assets held by the address issuing the CardTransfer message.  As each address then corresponds to an amount, the amount to be transferred to each address is the amount within the amount array with the same index as the address in the address array. 
 #### Issuance 
