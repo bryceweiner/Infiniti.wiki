@@ -37,6 +37,7 @@ A CardTransfer transaction is one in which a user reassigns an amount of assets 
 **Note: As the limit to the data which is attached to an XTO transaction is 1024 bytes, there is a maximum number of addresses to which assets may be reassigned per batch.  Large distributions may require several CardTransfer batch transactions.**
 #### Issuance 
 An Issuance transaction is a CardTransfer transaction which originates from the Dealer of the Deck from which Cards are to be transferred.  **All CardTransfer transactions originating from a Dealer are considered Issuance transactions, and are validated in accordance with the Issuance Mode of the Deck.**  As such, Dealers may not be recipients of CardTransfer transactions, as such assets will unable to be transferred again, and the assets are considered destroyed or "burnt".
+
 **Note: As the number of addresses which may be included in a batch may not match the total intended distribution, it is not recommended that batching be used for Issuance transactions unless the receiving addresses are to be used for wider distribution.**
 #### Burn
 A Burn transaction is a CardTransfer transaction in which Cards are returned to the Dealer of the Deck, rendering those assets unspendable.
