@@ -1,4 +1,4 @@
-Message declaration: (https://github.com/bryceweiner/Infiniti/blob/master/infiniti/protocol/protobuf/ip_identity.proto)
+Message declaration: https://github.com/bryceweiner/Infiniti/blob/master/infiniti/protocol/protobuf/ip_identity.proto
 
 The Infiniti protocol utilizes an implementation of hierarchical deterministic wallets (known as “BIP32 wallets” or “HD wallets”) in order to create a portable cryptographic identity.  As each HD wallet is derived from a single seed value, the Infiniti protocol generates a random seed value from 1.8MB of text drawn from various works of classic literature by way of a Markov sentence generator.  This create a plain English backup seed for the entire wallet.  The seed is then hashed 75,000 times, with the results concatenated into a string of 128 bytes, plus a 16-byte nonce.  AES-256 encryption is then applied to the seed using the user supplied password, and the encrypted result is then stored on disk. The plain English seed as well as the password must be written down and stored elsewhere as they cannot be recovered.
 
