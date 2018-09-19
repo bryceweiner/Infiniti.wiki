@@ -11,6 +11,7 @@ An HD wallet creates deterministic cryptocurrency addresses by traversing a Merk
 - _m/0/1h/X_ – Where _X_ matches that of a deposit address and the resulting key pair is used as a change address.
 - _m/0/2h/X_ – Where _X_ is a whole number between 0 and 0xFFFFFFFF and the resulting key pair is used as a staking address
 - _m/0/3h/X_ – Where _X_ is a whole number between 0 and 0xFFFFFFFF and the resulting key pair is used as a Dealer address for the Infiniti protocol
+
 The _X_ value and address type are stored on disk and the resulting key pair are generated in real time as needed.  Private keys are never stored on disk nor retained in memory beyond the operations in which they are required.
 
 # Import/Export
