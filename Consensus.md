@@ -28,12 +28,12 @@ The [Identity](https://github.com/bryceweiner/Infiniti/wiki/Identity) object req
 - If the [Card](https://github.com/bryceweiner/Infiniti/wiki/Cards) transfer [message](https://github.com/bryceweiner/Infiniti/wiki/Operation#messages) originated from the [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) of the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) from which cards are transferred, or
 - If the destination of the [Card](https://github.com/bryceweiner/Infiniti/wiki/Cards) transfer is to be the Dealer of the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks).
 
+####Balance
+A balance is the total amount of a specific asset sent to an address, minus the total amount of that asset sent from that address. 
+
 A valid [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) [message](https://github.com/bryceweiner/Infiniti/wiki/Operation#messages) does not contain an amount which exceeds the balance of the originating address.
 
 **Note: unlike [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) spawn transactions which require the fee be paid from the [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) address, the fees for [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transactions may be paid from any address in an Infiniti wallet.**
-#### Transfer
-#### Issuance 
-#### Burn
 ### Metaproof
 ### Claim
 ### Vote
