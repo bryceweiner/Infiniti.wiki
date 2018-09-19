@@ -24,23 +24,16 @@ The [Identity](https://github.com/bryceweiner/Infiniti/wiki/Identity) object req
 ### Deck
 [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) object consensus requires that the [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) be a valid [Identity](https://github.com/bryceweiner/Infiniti/wiki/Identity) object.  In addition, a valid [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) is one which matches the UTXO being consumed to fund the [message](https://github.com/bryceweiner/Infiniti/wiki/Operation#messages) transaction containing the creating the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) object proving the indicated [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) is the issuer of the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks).
 ### Card
-CardTransfer transactions have a different meaning depending upon:
+[CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transactions at the Application Consensus level have a different meaning depending upon:
 - If the [Card](https://github.com/bryceweiner/Infiniti/wiki/Cards) transfer [message](https://github.com/bryceweiner/Infiniti/wiki/Operation#messages) originated from the [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) of the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) from which cards are transferred, or
 - If the destination of the [Card](https://github.com/bryceweiner/Infiniti/wiki/Cards) transfer is to be the Dealer of the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks).
 
+A valid [CardTransfer] [message](https://github.com/bryceweiner/Infiniti/wiki/Operation#messages) (https://github.com/bryceweiner/Infiniti/wiki/Cards) does not contain an amount which exceeds the balance of the originating address.
+
 **Note: unlike [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) spawn transactions which require the fee be paid from the [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) address, the fees for [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transactions may be paid from any address in an Infiniti wallet.**
 #### Transfer
-A [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transaction is one in which a user reassigns an amount of assets to another address.  A user may not reassign an amount of an asset greater than that amount which has been sent to their address, subtracting those assets sent from that address in previous [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transactions (which creates a balance).  The public key which signs the blockchain transaction must match the address to which the assets were initially sent. 
-
-**[CardTransfers](https://github.com/bryceweiner/Infiniti/wiki/Cards) may be performed in batches**, where two arrays are provided: one of amounts and one of destination addresses.  The two arrays must be of equal length and the sum of the amounts must not exceed the balance of assets held by the address issuing the [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) message.  As each address then corresponds to an amount, the amount to be transferred to each address is the amount within the amount array with the same index as the address in the address array. 
-
-**Note: As the limit to the data which is attached to an XTO transaction is 1024 bytes, there is a maximum number of addresses to which assets may be reassigned per batch.  Large distributions may require several [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) batch transactions.**
 #### Issuance 
-An Issuance transaction is a [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transaction which originates from the [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) of the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) from which [Cards](https://github.com/bryceweiner/Infiniti/wiki/Cards) are to be transferred.  **All [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transactions originating from a [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) are considered Issuance transactions, and are validated in accordance with the Issuance Mode of the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks).**  As such, [Dealers](https://github.com/bryceweiner/Infiniti/wiki/Dealers) may not be recipients of [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transactions, as such assets will unable to be transferred again, and as such the assets sent to the address of a [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) which issued the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) are considered destroyed or "burnt" (see below).
-
-**Note: As the number of addresses which may be included in a batch may not match the total intended distribution, it is not recommended that batching be used for Issuance transactions unless the receiving addresses are to be used for wider distribution.**
 #### Burn
-A Burn transaction is a [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transaction in which [Cards](https://github.com/bryceweiner/Infiniti/wiki/Cards) are returned to the [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) of the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks), rendering those assets unspendable.
 ### Metaproof
 ### Claim
 ### Vote
@@ -48,8 +41,17 @@ A Burn transaction is a [CardTransfer](https://github.com/bryceweiner/Infiniti/w
 ### Register Dealer
 ### Spawn Deck
 ### Issue Cards
+An Issuance transaction is a [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transaction which originates from the [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) of the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) from which [Cards](https://github.com/bryceweiner/Infiniti/wiki/Cards) are to be transferred.  **All [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transactions originating from a [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) are considered Issuance transactions, and are validated in accordance with the Issuance Mode of the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks).**  As such, [Dealers](https://github.com/bryceweiner/Infiniti/wiki/Dealers) may not be recipients of [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transactions, as such assets will unable to be transferred again, and as such the assets sent to the address of a [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) which issued the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks) are considered destroyed or "burnt" (see below).
+
+**Note: As the number of addresses which may be included in a batch may not match the total intended distribution, it is not recommended that batching be used for Issuance transactions unless the receiving addresses are to be used for wider distribution.**
 ### Transfer Cards
+A [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transaction is one in which a user reassigns an amount of assets to another address.  A user may not reassign an amount of an asset greater than that amount which has been sent to their address, subtracting those assets sent from that address in previous [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transactions (which creates a balance).  The public key which signs the blockchain transaction must match the address to which the assets were initially sent. 
+
+**[CardTransfers](https://github.com/bryceweiner/Infiniti/wiki/Cards) may be performed in batches**, where two arrays are provided: one of amounts and one of destination addresses.  The two arrays must be of equal length and the sum of the amounts must not exceed the balance of assets held by the address issuing the [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) message.  As each address then corresponds to an amount, the amount to be transferred to each address is the amount within the amount array with the same index as the address in the address array. 
+
+**Note: As the limit to the data which is attached to an XTO transaction is 1024 bytes, there is a maximum number of addresses to which assets may be reassigned per batch.  Large distributions may require several [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) batch transactions.**
 ### Burn Cards
+A Burn transaction is a [CardTransfer](https://github.com/bryceweiner/Infiniti/wiki/Cards) transaction in which [Cards](https://github.com/bryceweiner/Infiniti/wiki/Cards) are returned to the [Dealer](https://github.com/bryceweiner/Infiniti/wiki/Dealers) of the [Deck](https://github.com/bryceweiner/Infiniti/wiki/Decks), rendering those assets unspendable.
 ### Issue Metaproof
 ### Claim Metaproof
 #### On Chain
