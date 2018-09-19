@@ -1,4 +1,4 @@
-Message declaration: (https://github.com/bryceweiner/Infiniti/blob/master/infiniti/protocol/protobuf/ip_deck.proto)
+Message declaration: https://github.com/bryceweiner/Infiniti/blob/master/infiniti/protocol/protobuf/ip_deck.proto
 
 A Deck describes the features and facets of the [Cards](https://github.com/bryceweiner/Infiniti/wiki/Cards) contained in the Deck. A Deck is described by:
 - A RFC4122 UUID
